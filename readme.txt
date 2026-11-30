@@ -4,15 +4,17 @@ Tags: ai, chatbot, assistant, groq, openai, woocommerce, customer support
 Requires at least: 5.8
 Tested up to: 6.4
 Requires PHP: 7.4
-Stable tag: 1.4.1
+Stable tag: 1.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-AI-powered chat assistant for WordPress. Supports Groq, OpenAI, Anthropic. BYOK (Bring Your Own Key).
+Free and open source AI chat assistant for WordPress. Supports Groq, OpenAI, Anthropic. BYOK (Bring Your Own Key). No licenses.
 
 == Description ==
 
 WP AI Assistant adds an intelligent chatbot to your WordPress site that can answer questions about your content, products, and services.
+
+**100 % free and open source.** Every feature is included for everyone: there are no premium versions or licenses. The code lives at https://github.com/carlosllamax/wp-ai-assistant
 
 **Features:**
 
@@ -29,6 +31,7 @@ WP AI Assistant adds an intelligent chatbot to your WordPress site that can answ
 * 🚦 Rate limiting to prevent abuse
 * 📈 Analytics events for GA4/GTM
 * 🔗 CRM webhooks for integrations
+* 🏷️ Optional "Powered by" footer you can hide
 
 **How it works:**
 
@@ -58,7 +61,7 @@ When WooCommerce is installed, the assistant can:
 
 = Is this plugin free? =
 
-Yes! The plugin is free and open source. You need an API key from an AI provider:
+Yes! The plugin is 100 % free and open source (GPL), with every feature included and no licenses. You need an API key from an AI provider:
 - **Groq** - Free tier available with generous limits
 - **OpenAI** - Paid, usage-based pricing
 - **Anthropic** - Paid, usage-based pricing
@@ -100,6 +103,12 @@ Yes! The plugin includes GDPR features:
 4. Mobile responsive design
 
 == Changelog ==
+
+= 1.5.0 =
+* 100 % free, no licenses
+* Removed: premium license activation and verification
+* Changed: Hide Branding is available to everyone
+* Old license data and its daily check are cleaned up automatically
 
 = 1.4.1 =
 * Improved: X close button on mobile (replaces minimize line)
@@ -164,6 +173,9 @@ Yes! The plugin includes GDPR features:
 * Order verification
 
 == Upgrade Notice ==
+
+= 1.5.0 =
+100 % free, no licenses. Every feature, including Hide Branding, is now available to everyone.
 
 = 1.0.0 =
 Initial release of WP AI Assistant.

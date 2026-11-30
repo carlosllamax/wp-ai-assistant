@@ -5,11 +5,11 @@
 ![WordPress](https://img.shields.io/badge/WordPress-5.8+-blue.svg)
 ![PHP](https://img.shields.io/badge/PHP-7.4+-purple.svg)
 ![License](https://img.shields.io/badge/License-GPL--2.0--or--later-green.svg)
-![Version](https://img.shields.io/badge/Version-1.0.0-orange.svg)
+![Version](https://img.shields.io/badge/Version-1.5.0-orange.svg)
 
 ## ✨ Features
 
-- 🆓 **Free to use** - BYOK (Bring Your Own Key) model, no monthly fees
+- 🆓 **100 % free and open source** - Every feature included, no premium version and no licenses. BYOK (Bring Your Own Key), no monthly fees
 - 🚀 **Groq Support** - Use Llama 3.1 70B for free with Groq API
 - 🤖 **OpenAI Compatible** - Also supports GPT-4 and other OpenAI models
 - 🛒 **WooCommerce Integration** - Order lookup with email verification
@@ -87,7 +87,7 @@ That's it! The chat widget will appear on your site.
 | Setting | Description | Default |
 |---------|-------------|---------|
 | Rate Limit | Max requests per minute per user | 20 |
-| Hide Branding | Remove "Powered by" footer | ❌ Disabled |
+| Hide Branding | Remove "Powered by" footer (free for everyone) | ❌ Disabled |
 
 ## 🛒 WooCommerce Integration
 

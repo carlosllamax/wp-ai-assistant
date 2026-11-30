@@ -5,6 +5,18 @@ All notable changes to WP AI Assistant will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 2026-11-30
+
+100 % free, no licenses.
+
+### Removed
+- **Premium license system**: license activation, deactivation and the daily check against carlosllamax.com
+- "PRO" badge and "Get a license" notice in the settings page
+
+### Changed
+- **Hide Branding** is now available to everyone, no license needed
+- Data left by the old license system (license key, email, cached status and the daily cron) is removed automatically
+
 ## [1.4.1] - 2025-01-03
 
 ### Changed
