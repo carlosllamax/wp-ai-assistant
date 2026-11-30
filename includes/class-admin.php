@@ -637,25 +637,15 @@ class WPAIA_Admin {
                                     <th scope="row">
                                         <label for="wpaia_hide_branding">
                                             <?php _e('Hide Branding', 'wp-ai-assistant'); ?>
-                                            <span class="wpaia-premium-badge"><?php _e('PRO', 'wp-ai-assistant'); ?></span>
                                         </label>
                                     </th>
                                     <td>
                                         <label class="wpaia-switch">
-                                            <input type="checkbox" name="wpaia_settings[hide_branding]" id="wpaia_hide_branding" value="1" 
-                                                   <?php checked(!empty($options['hide_branding'])); ?>
-                                                   <?php disabled(!WP_AI_Assistant::has_valid_license()); ?>>
+                                            <input type="checkbox" name="wpaia_settings[hide_branding]" id="wpaia_hide_branding" value="1"
+                                                   <?php checked(!empty($options['hide_branding'])); ?>>
                                             <span class="wpaia-slider"></span>
                                         </label>
-                                        <?php if (!WP_AI_Assistant::has_valid_license()): ?>
-                                        <p class="description wpaia-premium-notice">
-                                            <span class="dashicons dashicons-lock"></span>
-                                            <?php _e('Requires a valid license. ', 'wp-ai-assistant'); ?>
-                                            <a href="https://carlosllamax.com/wp-ai-assistant/" target="_blank"><?php _e('Get a license', 'wp-ai-assistant'); ?></a>
-                                        </p>
-                                        <?php else: ?>
                                         <p class="description"><?php _e('Hide "Powered by carlosllamax.com" from the chat widget footer.', 'wp-ai-assistant'); ?></p>
-                                        <?php endif; ?>
                                     </td>
                                 </tr>
                             </table>

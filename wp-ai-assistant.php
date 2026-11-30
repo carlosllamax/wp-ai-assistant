@@ -2,8 +2,8 @@
 /**
  * Plugin Name: WP AI Assistant
  * Plugin URI: https://github.com/carlosllamax/wp-ai-assistant
- * Description: AI-powered chat assistant for WordPress. Supports Groq, OpenAI, Anthropic. BYOK (Bring Your Own Key).
- * Version: 1.4.1
+ * Description: Free and open source AI chat assistant for WordPress. Supports Groq, OpenAI, Anthropic. BYOK (Bring Your Own Key). No licenses, every feature included.
+ * Version: 1.5.0
  * Author: Carlos Llamas
  * Author URI: https://carlosllamax.com
  * License: GPL v2 or later
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Plugin constants
-define('WPAIA_VERSION', '1.3.0');
+define('WPAIA_VERSION', '1.5.0');
 define('WPAIA_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('WPAIA_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('WPAIA_PLUGIN_BASENAME', plugin_basename(__FILE__));
@@ -64,7 +64,6 @@ final class WP_AI_Assistant {
         require_once WPAIA_PLUGIN_DIR . 'includes/class-context-builder.php';
         require_once WPAIA_PLUGIN_DIR . 'includes/class-conversation.php';
         require_once WPAIA_PLUGIN_DIR . 'includes/class-updater.php';
-        require_once WPAIA_PLUGIN_DIR . 'includes/class-license.php';
         
         // Database and conversations
         require_once WPAIA_PLUGIN_DIR . 'includes/class-database.php';
@@ -121,8 +120,8 @@ final class WP_AI_Assistant {
         if (is_admin()) {
             new WPAIA_Admin();
             new WPAIA_Updater();
-            new WPAIA_License();
             new WPAIA_Conversations_Admin();
+            $this->remove_legacy_license_data();
         }
         
         // REST API
@@ -147,33 +146,21 @@ final class WP_AI_Assistant {
      */
     public static function get_option($key, $default = '') {
         $options = get_option('wpaia_settings', array());
-        $value = isset($options[$key]) ? $options[$key] : $default;
-        
-        // hide_branding requires valid premium license
-        if ($key === 'hide_branding' && $value) {
-            return self::has_valid_license();
-        }
-        
-        return $value;
+        return isset($options[$key]) ? $options[$key] : $default;
     }
-    
+
     /**
-     * Check if site has valid premium license
+     * Remove data left by the old premium license system (before 1.5.0)
      */
-    public static function has_valid_license() {
-        static $license_valid = null;
-        
-        if ($license_valid === null) {
-            $license_key = get_option('wpaia_license_key', '');
-            if (empty($license_key)) {
-                $license_valid = false;
-            } else {
-                $cached = get_transient('wpaia_license_status');
-                $license_valid = ($cached === 'valid');
-            }
+    private function remove_legacy_license_data() {
+        if (wp_next_scheduled('wpaia_daily_license_check')) {
+            wp_clear_scheduled_hook('wpaia_daily_license_check');
         }
-        
-        return $license_valid;
+        if (get_option('wpaia_license_key', false) !== false) {
+            delete_option('wpaia_license_key');
+            delete_option('wpaia_license_email');
+            delete_transient('wpaia_license_status');
+        }
     }
     
     /**

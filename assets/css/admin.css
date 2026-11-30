@@ -272,45 +272,6 @@
     cursor: not-allowed;
 }
 
-/* Premium Badge */
-.wpaia-premium-badge {
-    display: inline-block;
-    background: linear-gradient(135deg, var(--wpaia-accent) 0%, #f09d9f 100%);
-    color: var(--wpaia-white);
-    font-size: 10px;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 10px;
-    margin-left: 8px;
-    vertical-align: middle;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-
-.wpaia-premium-notice {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    color: var(--wpaia-accent) !important;
-    font-style: italic;
-}
-
-.wpaia-premium-notice .dashicons {
-    font-size: 14px;
-    width: 14px;
-    height: 14px;
-}
-
-.wpaia-premium-notice a {
-    color: var(--wpaia-accent);
-    font-weight: 600;
-}
-
-.wpaia-premium-notice a:hover {
-    color: var(--wpaia-accent-hover);
-    text-decoration: underline;
-}
-
 /* Form Table */
 .wpaia-card .form-table {
     margin: 0;
@@ -518,86 +479,6 @@
     font-size: 26px;
     width: 26px;
     height: 26px;
-}
-
-/* License Card */
-.wpaia-license-card {
-    background: var(--wpaia-primary);
-    color: var(--wpaia-white);
-    border: none;
-}
-
-.wpaia-license-card h3 {
-    color: var(--wpaia-white);
-    border-bottom-color: rgba(255,255,255,0.2);
-}
-
-.wpaia-license-status {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 600;
-    margin-bottom: 12px;
-}
-
-.wpaia-license-active {
-    color: var(--wpaia-success);
-}
-
-.wpaia-license-inactive {
-    color: rgba(255,255,255,0.7);
-}
-
-.wpaia-license-email {
-    font-size: 12px;
-    opacity: 0.8;
-    margin-bottom: 8px;
-}
-
-.wpaia-license-card input.regular-text {
-    width: 100%;
-    margin-bottom: 12px;
-    background: rgba(255,255,255,0.1);
-    border: 1px solid rgba(255,255,255,0.2);
-    color: var(--wpaia-white);
-}
-
-.wpaia-license-card input.regular-text::placeholder {
-    color: rgba(255,255,255,0.5);
-}
-
-.wpaia-premium-features {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 16px 0;
-    font-size: 13px;
-}
-
-.wpaia-premium-features li {
-    padding: 6px 0;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.wpaia-premium-features li::before {
-    content: '✓';
-    color: var(--wpaia-accent);
-    font-weight: bold;
-}
-
-.wpaia-license-buttons {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.wpaia-license-card .button {
-    flex: 1;
-    text-align: center;
-    background: var(--wpaia-accent) !important;
-    border-color: var(--wpaia-accent) !important;
-    color: var(--wpaia-white) !important;
 }
 
 /* Footer */
