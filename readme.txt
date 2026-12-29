@@ -4,7 +4,7 @@ Tags: ai, chatbot, assistant, groq, openai, woocommerce, customer support
 Requires at least: 5.8
 Tested up to: 6.4
 Requires PHP: 7.4
-Stable tag: 1.5.0
+Stable tag: 1.5.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -103,6 +103,11 @@ Yes! The plugin includes GDPR features:
 4. Mobile responsive design
 
 == Changelog ==
+
+= 1.5.1 =
+* Security: replies that copy or talk about the assistant's instructions are no longer shown or saved
+* Security: new rules against revealing the instructions or inventing prices, stock, dates or policies
+* New: record of blocked replies (when, conversation and reason, never the text)
 
 = 1.5.0 =
 * 100 % free, no licenses

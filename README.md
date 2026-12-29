@@ -5,7 +5,7 @@
 ![WordPress](https://img.shields.io/badge/WordPress-5.8+-blue.svg)
 ![PHP](https://img.shields.io/badge/PHP-7.4+-purple.svg)
 ![License](https://img.shields.io/badge/License-GPL--2.0--or--later-green.svg)
-![Version](https://img.shields.io/badge/Version-1.5.0-orange.svg)
+![Version](https://img.shields.io/badge/Version-1.5.1-orange.svg)
 
 ## ✨ Features
 

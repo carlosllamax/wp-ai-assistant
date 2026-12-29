@@ -125,6 +125,10 @@ class WPAIA_REST_API {
             return $response;
         }
         
+        // Last check before saving or showing it. The filter runs first: whatever it returns is checked too
+        $response['content'] = (string) apply_filters('wpaia_assistant_reply', $response['content'], $message, $messages[0]['content']);
+        $response['content'] = WPAIA_Reply_Guard::check($response['content'], $message, $messages[0]['content'], $conversation_id);
+        
         // Save to history
         WPAIA_Conversation::add_message($conversation_id, 'user', $message);
         WPAIA_Conversation::add_message($conversation_id, 'assistant', $response['content']);
@@ -249,7 +253,7 @@ class WPAIA_REST_API {
         $messages = array();
         
         // System prompt with context
-        $system_prompt = WPAIA_Context_Builder::get_system_prompt();
+        $system_prompt = WPAIA_Context_Builder::get_system_prompt() . WPAIA_Reply_Guard::prompt_rules();
         $context = WPAIA_Context_Builder::build();
         
         // Add order context if verified

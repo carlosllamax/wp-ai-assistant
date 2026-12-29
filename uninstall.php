@@ -23,6 +23,7 @@ function wpaia_uninstall_cleanup() {
     delete_option('wpaia_license_key');
     delete_option('wpaia_license_email');
     delete_option('wpaia_db_version');
+    delete_option('wpaia_blocked_replies');
     
     // Delete transients
     $wpdb->query("DELETE FROM {$wpdb->options} WHERE option_name LIKE '_transient_wpaia_%'");

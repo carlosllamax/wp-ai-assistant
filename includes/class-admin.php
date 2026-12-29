@@ -372,6 +372,7 @@ class WPAIA_Admin {
                                                   rows="6" class="large-text" 
                                                   placeholder="<?php esc_attr_e('You are a helpful assistant for {site_name}. Be friendly, concise, and helpful.', 'wp-ai-assistant'); ?>"><?php echo esc_textarea($options['system_prompt'] ?? ''); ?></textarea>
                                         <p class="description"><?php _e('Customize how the AI behaves. Use {site_name} as placeholder. Leave empty for default.', 'wp-ai-assistant'); ?></p>
+                                        <p class="description"><strong><?php _e('Do not write names, margins or private notes here or in the knowledge base: a visitor may get the assistant to tell them.', 'wp-ai-assistant'); ?></strong></p>
                                     </td>
                                 </tr>
                             </table>
