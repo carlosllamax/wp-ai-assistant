@@ -3,7 +3,7 @@
  * Plugin Name: WP AI Assistant
  * Plugin URI: https://github.com/carlosllamax/wp-ai-assistant
  * Description: Free and open source AI chat assistant for WordPress. Supports Groq, OpenAI, Anthropic. BYOK (Bring Your Own Key). No licenses, every feature included.
- * Version: 1.5.0
+ * Version: 1.5.1
  * Author: Carlos Llamas
  * Author URI: https://carlosllamax.com
  * License: GPL v2 or later
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Plugin constants
-define('WPAIA_VERSION', '1.5.0');
+define('WPAIA_VERSION', '1.5.1');
 define('WPAIA_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('WPAIA_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('WPAIA_PLUGIN_BASENAME', plugin_basename(__FILE__));
@@ -59,6 +59,7 @@ final class WP_AI_Assistant {
     private function load_dependencies() {
         // Core classes
         require_once WPAIA_PLUGIN_DIR . 'includes/class-admin.php';
+        require_once WPAIA_PLUGIN_DIR . 'includes/class-reply-guard.php';
         require_once WPAIA_PLUGIN_DIR . 'includes/class-rest-api.php';
         require_once WPAIA_PLUGIN_DIR . 'includes/class-chat-widget.php';
         require_once WPAIA_PLUGIN_DIR . 'includes/class-context-builder.php';
